@@ -1,0 +1,5 @@
+"use client";
+import { AlertTriangle, ArrowRight } from "lucide-react";
+import { AnimatedSection, SectionTitle } from "@/components/AnimatedSection";
+import { Dictionary } from "@/lib/translations";
+export function Process({t}:{t:Dictionary}){return <AnimatedSection id="process" className="section-padding bg-white"><div className="container-premium"><SectionTitle eyebrow="Process" title={t.processTitle}/><div className="grid gap-4 lg:grid-cols-4">{t.process.map((step,i)=><div key={step} className="relative rounded-[2rem] bg-slate-50 p-6 premium-border"><span className="gold-gradient flex h-12 w-12 items-center justify-center rounded-full font-display text-xl font-semibold text-garnet-900">{i+1}</span><h3 className="mt-6 font-display text-2xl font-semibold text-graphite">{step}</h3>{i<3&&<ArrowRight className="absolute right-5 top-8 hidden text-gold-700 lg:block"/>}</div>)}</div><div className="mt-8 flex gap-3 rounded-[2rem] border border-gold-500/30 bg-gold-100/45 p-5 text-sm font-medium text-garnet-900"><AlertTriangle className="shrink-0" size={20}/><p>{t.disclaimer}</p></div></div></AnimatedSection>}

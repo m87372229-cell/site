@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f8fafc;color:#1f2933;font-feature-settings:"cv02","cv03","cv04","cv11"}
+::selection{background:rgba(212,160,23,.35)}
+a,button,input,select,textarea{transition:color .35s ease,background-color .35s ease,border-color .35s ease,box-shadow .35s ease,transform .35s ease,opacity .35s ease}
+img{transition:transform .7s cubic-bezier(.22,1,.36,1),filter .7s cubic-bezier(.22,1,.36,1)}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+.container-premium{@apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8}
+.section-padding{@apply py-16 sm:py-20 lg:py-28}
+.premium-border{border:1px solid rgba(154,111,10,.18)}
+.gold-gradient{background:linear-gradient(135deg,#f7c948 0%,#d4a017 46%,#9a6f0a 100%)}
+.garnet-gradient{background:linear-gradient(135deg,#881337 0%,#4c0519 100%)}
+.text-balance{text-wrap:balance}
+.skip-link{position:absolute;left:-999px;top:12px;z-index:100;background:#fff;padding:8px 12px;border-radius:999px}
+.skip-link:focus{left:12px}
+
+.premium-services-bg{
+  background:
+    radial-gradient(circle at 18% 18%, rgba(212,160,23,.22), transparent 32%),
+    radial-gradient(circle at 82% 12%, rgba(136,19,55,.16), transparent 30%),
+    radial-gradient(circle at 50% 90%, rgba(212,160,23,.18), transparent 34%),
+    linear-gradient(135deg, #ffffff 0%, #f8fafc 38%, #fff7df 66%, #ffffff 100%);
+  background-size: 140% 140%;
+  animation: premiumFlow 14s ease-in-out infinite alternate;
+}
+
+.premium-burgundy-bg{
+  background:
+    radial-gradient(circle at 16% 18%, rgba(247,201,72,.28), transparent 31%),
+    radial-gradient(circle at 88% 10%, rgba(255,255,255,.14), transparent 30%),
+    radial-gradient(circle at 70% 82%, rgba(212,160,23,.24), transparent 34%),
+    linear-gradient(135deg, #2a0613 0%, #4c0519 35%, #881337 70%, #3b0718 100%);
+  background-size: 155% 155%;
+  animation: burgundyFlow 16s ease-in-out infinite alternate;
+}
+
+@keyframes premiumFlow{
+  from{background-position:0% 40%}
+  to{background-position:100% 60%}
+}
+
+@keyframes burgundyFlow{
+  from{background-position:0% 50%}
+  to{background-position:100% 45%}
+}
